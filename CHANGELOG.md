@@ -1,3 +1,14 @@
+## [0.8.8](https://github.com/observeinc/terraform-observe-aws-quickstart/compare/v0.8.7...v0.8.8) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** require observe provider >= 0.14.73 (eMudhra CA distrust) ([#48](https://github.com/observeinc/terraform-observe-aws-quickstart/issues/48)) ([785ef12](https://github.com/observeinc/terraform-observe-aws-quickstart/commit/785ef124127d144964358e8d97461c02c5c5a5f7)), closes [observeinc/terraform-provider-observe#415](https://github.com/observeinc/terraform-provider-observe/issues/415)
+* strip region prefix from Lambda@Edge FunctionName in resourceId ([f72ed66](https://github.com/observeinc/terraform-observe-aws-quickstart/commit/f72ed66373ed11c1daa23cb0d52f107f434bf56b))
+* **tflint:** bump observeinc ruleset to 0.1.4 (go 1.26.10 rebuild) ([#49](https://github.com/observeinc/terraform-observe-aws-quickstart/issues/49)) ([af0704b](https://github.com/observeinc/terraform-observe-aws-quickstart/commit/af0704bc085efad5346039526e78c828746be727))
+
+
+
 ## [0.8.7](https://github.com/observeinc/terraform-observe-aws-quickstart/compare/v0.8.6...v0.8.7) (2026-07-28)
 
 
